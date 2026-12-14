@@ -1,0 +1,15 @@
+F:\практика\autosalon\autosalon\bin\Debug\autosalon.exe.config
+F:\практика\autosalon\autosalon\bin\Debug\autosalon.exe
+F:\практика\autosalon\autosalon\bin\Debug\autosalon.pdb
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.csproj.AssemblyReference.cache
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.Form1.resources
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.Properties.Resources.resources
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.csproj.GenerateResource.cache
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.csproj.CoreCompileInputs.cache
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.exe
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.pdb
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.Form3.resources
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.Form2.resources
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.Form4.resources
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.Form5.resources
+F:\практика\autosalon\autosalon\obj\Debug\autosalon.Form6.resources
